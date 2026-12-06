@@ -1,0 +1,98 @@
+[
+  {
+    "id": "r001",
+    "title": "The Four-Day Week",
+    "topic": "Work",
+    "passage": [
+      "In 2022, more than seventy British companies took part in the world's largest trial of a four-day working week. Employees kept their full salaries while working around eighty per cent of their previous hours, on the condition that productivity did not fall.",
+      "The results surprised many sceptics. Most participating firms reported that revenue stayed broadly the same, while staff sickness and resignations dropped considerably. Ninety-two per cent of companies chose to continue with the shorter week after the trial ended.",
+      "Critics, however, note that the trial was voluntary, meaning the firms involved were likely to be enthusiastic from the start. They also argue that the model is far harder to apply in sectors such as healthcare and retail, where work cannot simply be compressed into fewer days."
+    ],
+    "glossary": [
+      {"word": "sceptic", "uz": "shubha bilan qarovchi odam"},
+      {"word": "considerably", "uz": "sezilarli darajada"},
+      {"word": "voluntary", "uz": "ixtiyoriy"},
+      {"word": "compress", "uz": "siqmoq, qisqartirmoq"}
+    ],
+    "questions": [
+      {"question": "What condition did employees have to meet during the trial?", "options": ["Work longer hours on four days", "Accept a lower salary", "Maintain their productivity", "Work from home"], "correct": 2, "explanation": "Paragraph A: \"on the condition that productivity did not fall\"."}
+    ],
+    "tfng": [
+      {"statement": "Most companies decided to keep the four-day week after the trial.", "answer": "TRUE", "why": "Paragraph B: 92% of companies chose to continue."},
+      {"statement": "The trial led to a significant rise in company profits.", "answer": "FALSE", "why": "Revenue 'stayed broadly the same' — o'smagan."},
+      {"statement": "Hospitals in the UK are planning their own four-day week trial.", "answer": "NOT GIVEN", "why": "Matnda kasalxonalarning rejalari haqida ma'lumot yo'q."}
+    ]
+  },
+  {
+    "id": "r002",
+    "title": "Why We Forget",
+    "topic": "Psychology",
+    "passage": [
+      "In the 1880s, the German psychologist Hermann Ebbinghaus memorised lists of nonsense syllables and tested himself at intervals. He discovered that memory fades remarkably quickly: within a day, he had forgotten more than half of what he had learnt. This pattern became known as the forgetting curve.",
+      "Ebbinghaus also found a remedy. Each time he reviewed the material, the curve became less steep, and the information lasted longer before fading. Reviews spaced out over increasing intervals were far more effective than repeating the same material many times in a single session.",
+      "This principle, now called spaced repetition, underpins many modern language-learning apps. Yet researchers caution that timing alone is not enough: learners who actively try to recall information, rather than simply rereading it, remember significantly more."
+    ],
+    "glossary": [
+      {"word": "interval", "uz": "oraliq, vaqt oralig'i"},
+      {"word": "remedy", "uz": "davo, yechim"},
+      {"word": "underpin", "uz": "asos bo'lmoq"},
+      {"word": "caution", "uz": "ogohlantirmoq"}
+    ],
+    "questions": [
+      {"question": "According to the passage, what makes reviewing most effective?", "options": ["Repeating material many times in one session", "Spacing reviews over increasing intervals", "Using nonsense syllables", "Studying only once a day"], "correct": 1, "explanation": "Paragraph B: reviews spaced out over increasing intervals were far more effective."}
+    ],
+    "tfng": [
+      {"statement": "Ebbinghaus forgot over half of the material within one day.", "answer": "TRUE", "why": "Paragraph A: 'within a day … more than half'."},
+      {"statement": "Rereading is as effective as actively recalling information.", "answer": "FALSE", "why": "Paragraph C: active recall bilan ko'proq eslab qolinadi."},
+      {"statement": "Ebbinghaus designed the first language-learning app.", "answer": "NOT GIVEN", "why": "Matnda bu haqda hech narsa aytilmagan (va bu tarixan noto'g'ri)."}
+    ]
+  },
+  {
+    "id": "r003",
+    "title": "Vertical Farming",
+    "topic": "Food & Technology",
+    "passage": [
+      "Vertical farms grow crops in stacked layers inside buildings, using LED lighting and nutrient-rich water instead of soil. Supporters claim they can produce up to a hundred times more food per square metre than traditional fields, while using a fraction of the water.",
+      "Because the environment is fully controlled, crops can be harvested all year round and pesticides are rarely needed. Locating farms in cities also shortens supply chains, so lettuce can reach supermarket shelves within hours of being picked.",
+      "The main obstacle is energy. Artificial lighting is expensive, and several high-profile vertical farming start-ups have gone bankrupt as electricity prices rose. For now, the technology is mostly limited to high-value leafy greens and herbs rather than staple crops such as wheat or rice."
+    ],
+    "glossary": [
+      {"word": "stacked", "uz": "ustma-ust qo'yilgan"},
+      {"word": "supply chain", "uz": "yetkazib berish zanjiri"},
+      {"word": "obstacle", "uz": "to'siq"},
+      {"word": "staple crop", "uz": "asosiy oziq-ovqat ekini"}
+    ],
+    "questions": [
+      {"question": "What is identified as the biggest challenge for vertical farms?", "options": ["Pest control", "Water shortages", "The cost of energy", "Lack of urban space"], "correct": 2, "explanation": "Paragraph C: \"The main obstacle is energy.\""}
+    ],
+    "tfng": [
+      {"statement": "Vertical farms use less water than traditional farms.", "answer": "TRUE", "why": "Paragraph A: 'a fraction of the water'."},
+      {"statement": "Vertical farms are currently a major source of rice.", "answer": "FALSE", "why": "Paragraph C: asosan ko'katlar, guruch yoki bug'doy emas."},
+      {"statement": "Most vertical farms are owned by supermarket chains.", "answer": "NOT GIVEN", "why": "Egalik haqida ma'lumot berilmagan."}
+    ]
+  },
+  {
+    "id": "r004",
+    "title": "The Decline of Bees",
+    "topic": "Environment",
+    "passage": [
+      "Bees pollinate around a third of the crops humans eat, from apples to almonds. Over recent decades, however, beekeepers in Europe and North America have reported alarming losses, with some losing over a third of their colonies in a single winter.",
+      "Scientists believe there is no single cause. Habitat loss has reduced the variety of flowers bees depend on, certain pesticides appear to impair their ability to navigate, and parasites such as the varroa mite spread viruses between colonies.",
+      "Some solutions are surprisingly simple. Leaving road verges and gardens unmown allows wildflowers to grow, and several countries have restricted the use of the pesticides most strongly linked to bee deaths. Early evidence suggests that local bee populations recover when such measures are combined."
+    ],
+    "glossary": [
+      {"word": "pollinate", "uz": "changlatmoq"},
+      {"word": "colony", "uz": "koloniya, oila (asalarilar)"},
+      {"word": "impair", "uz": "zaiflashtirmoq, buzmoq"},
+      {"word": "verge", "uz": "yo'l cheti (o't-o'lanli joy)"}
+    ],
+    "questions": [
+      {"question": "What does the writer say about the causes of bee decline?", "options": ["Pesticides are the only cause", "Several factors are involved", "Scientists have no idea", "Parasites are no longer a problem"], "correct": 1, "explanation": "Paragraph B: \"there is no single cause\" — bir nechta omil."}
+    ],
+    "tfng": [
+      {"statement": "Some beekeepers have lost more than a third of their colonies in one winter.", "answer": "TRUE", "why": "Paragraph A."},
+      {"statement": "All pesticides have been banned in Europe.", "answer": "FALSE", "why": "Faqat ba'zi mamlakatlar ayrim pestitsidlarni cheklagan."},
+      {"statement": "Honey prices have doubled as a result of bee losses.", "answer": "NOT GIVEN", "why": "Asal narxi haqida gap yo'q."}
+    ]
+  }
+]

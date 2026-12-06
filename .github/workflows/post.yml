@@ -1,0 +1,42 @@
+name: Daily lesson
+
+on:
+  schedule:
+    - cron: "7 13 * * *"   # 18:07 Tashkent (UTC+5) every day
+  workflow_dispatch:
+    inputs:
+      type:
+        description: "Lesson type (empty = today's schedule)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency: daily-lesson
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Post lesson
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL || '@IELTS_C1C2' }}
+        run: |
+          if [ -n "${{ inputs.type }}" ]; then
+            python -m bot.post --type "${{ inputs.type }}"
+          else
+            python -m bot.post
+          fi
+      - name: Save progress
+        run: |
+          git config user.name "lesson-bot"
+          git config user.email "lesson-bot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "Posted lesson $(date -u +%F)" && git push)

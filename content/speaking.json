@@ -1,0 +1,30 @@
+[
+  {
+    "id": "s001",
+    "part2": {"topic": "Describe a skill you learned that took a long time.", "bullets": ["what the skill is", "when and how you learned it", "why it took so long", "and explain how you feel about it now"]},
+    "phrases": ["It was a steep learning curve.", "I almost threw in the towel several times.", "It finally clicked when …", "Looking back, it was well worth the effort."],
+    "model": "I'd like to talk about learning to play the guitar, which honestly took me far longer than I'd expected. I started when I was about fifteen, mainly by watching online tutorials. It was a steep learning curve — my fingers hurt for weeks and I almost threw in the towel several times. What made it so slow was that I had no teacher, so I kept repeating the same mistakes. It finally clicked when I joined a small band at university. Looking back, it was well worth the effort.",
+    "part3": ["Why do some people give up learning new skills quickly?", "Is it better to learn a skill from a teacher or by yourself?", "Which skills will be most important in the future?"]
+  },
+  {
+    "id": "s002",
+    "part2": {"topic": "Describe a place in your city where people go to relax.", "bullets": ["where it is", "what it looks like", "what people do there", "and explain why it is a good place to relax"]},
+    "phrases": ["It's tucked away in …", "It's a real oasis of calm.", "It's a stone's throw from …", "What makes it special is …"],
+    "model": "I'd like to describe a small park in my neighbourhood. It's tucked away behind a busy main road, but once you step inside, it's a real oasis of calm. There's a pond in the middle surrounded by old trees, and in the evenings families stroll around while older people play chess. It's only a stone's throw from my house, so I often go there after work. What makes it special is the contrast — you can hear birds instead of traffic, which instantly helps me unwind.",
+    "part3": ["Why do people in cities find it hard to relax?", "Should governments create more green spaces in cities?", "How have the ways people relax changed compared to the past?"]
+  },
+  {
+    "id": "s003",
+    "part2": {"topic": "Describe a time when you received good advice.", "bullets": ["who gave you the advice", "what the advice was", "why you needed it", "and explain how it helped you"]},
+    "phrases": ["I was at a crossroads.", "It really struck a chord with me.", "I took it to heart.", "In hindsight, …"],
+    "model": "A few years ago I was at a crossroads, trying to decide whether to study economics or computer science. My older cousin, who works as an engineer, told me to choose the subject I would happily study even without exams. That really struck a chord with me, because I'd been focusing only on salaries. I took it to heart and chose computer science, which I genuinely enjoy. In hindsight, it was the best decision I've made, since motivation turned out to matter far more than I'd realised.",
+    "part3": ["Do young people today listen to their parents' advice?", "Is advice from professionals more valuable than advice from friends?", "Why do some people prefer to search online for advice?"]
+  },
+  {
+    "id": "s004",
+    "part2": {"topic": "Describe a piece of technology you couldn't live without.", "bullets": ["what it is", "when you got it", "how you use it", "and explain why it is so important to you"]},
+    "phrases": ["It has become second nature to …", "I rely on it heavily for …", "It's a double-edged sword.", "I'd be lost without it."],
+    "model": "The piece of technology I couldn't live without is probably my laptop. I got it when I started university, and since then I've relied on it heavily for both studying and work. Checking emails and writing reports on it has become second nature to me. I also use it to prepare for IELTS — I watch lectures and practise writing essays. Having said that, it's a double-edged sword, because it's easy to get distracted. Still, I'd honestly be lost without it.",
+    "part3": ["Has technology made people's lives easier or more stressful?", "Should children be allowed to use smartphones?", "What technology might change our lives in the next twenty years?"]
+  }
+]

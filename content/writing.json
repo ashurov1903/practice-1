@@ -1,0 +1,50 @@
+[
+  {
+    "id": "w001",
+    "task": "Some people believe that university education should be free for all students. Others think students should pay for their own studies. Discuss both views and give your own opinion.",
+    "poll_question": "University education should be free for everyone.",
+    "upgrades": [
+      {"b6": "Free university is good because poor students can study.", "b8": "Abolishing tuition fees would widen access to higher education, particularly for students from low-income backgrounds.", "why_uz": "'good' o'rniga aniq natija (widen access), 'poor students' o'rniga akademik ibora (low-income backgrounds)."},
+      {"b6": "But it costs a lot of money for the government.", "b8": "However, such a policy would place a considerable burden on public finances.", "why_uz": "'But' gap boshida norasmiy; 'place a burden on' — kuchli collocation."},
+      {"b6": "In my opinion, students should pay a little.", "b8": "On balance, I believe a partial contribution from students, linked to their future earnings, offers the fairest solution.", "why_uz": "Fikr aniq va asoslangan: qanday qilib to'lash kerakligi ham ko'rsatilgan."}
+    ],
+    "phrases": ["Proponents of this view argue that …", "This is not to say that …", "A compelling argument in favour of … is …", "On balance, I would contend that …"],
+    "challenge": {"sentence": "Many students have a lot of debt after university and it is a big problem.", "model": "A significant proportion of graduates are burdened with substantial debt, which can delay major life decisions such as buying a home."}
+  },
+  {
+    "id": "w002",
+    "task": "In many countries, more and more people are choosing to live alone. Why is this happening? Is this a positive or negative development?",
+    "poll_question": "Living alone is a positive trend.",
+    "upgrades": [
+      {"b6": "People live alone because they have more money now.", "b8": "Rising disposable incomes have made it financially viable for many adults to live independently.", "why_uz": "'have more money' → 'rising disposable incomes', 'possible' → 'financially viable'."},
+      {"b6": "Living alone can make people feel very lonely.", "b8": "Living alone may, however, lead to social isolation, which has been linked to a range of mental health problems.", "why_uz": "Hedging (may), aniq atama (social isolation) va natijani kengaytirish."},
+      {"b6": "There are good and bad sides of this.", "b8": "While this trend reflects greater personal freedom, it also poses challenges for both individuals and society.", "why_uz": "'good and bad sides' → contrast bilan aniq tezis."}
+    ],
+    "phrases": ["This trend can be attributed to …", "A further contributing factor is …", "It could be argued that …", "Overall, the advantages outweigh the drawbacks."],
+    "challenge": {"sentence": "Young people want freedom so they move out from their parents' house.", "model": "Many young adults leave the family home in pursuit of greater autonomy and privacy."}
+  },
+  {
+    "id": "w003",
+    "task": "Some people think that governments should spend money on public services rather than on the arts. To what extent do you agree or disagree?",
+    "poll_question": "Governments should spend less on the arts and more on public services.",
+    "upgrades": [
+      {"b6": "Hospitals and schools are more important than art.", "b8": "Essential services such as healthcare and education should arguably take precedence over cultural funding.", "why_uz": "'more important' → 'take precedence over'; 'arguably' bilan muloyim fikr."},
+      {"b6": "Art is also important because it makes tourists come.", "b8": "That said, the arts generate significant revenue by attracting tourism and creative industries.", "why_uz": "'That said' — kontrast; 'makes tourists come' → 'attracting tourism'."},
+      {"b6": "So the government should give money to both.", "b8": "Consequently, a balanced approach that funds both areas is likely to serve society best.", "why_uz": "Xulosa mantiqiy bog'lovchi va aniq tavsiya bilan."}
+    ],
+    "phrases": ["I partly agree with this view because …", "It would be short-sighted to …", "Not only does … but it also …", "In the long run, …"],
+    "challenge": {"sentence": "Museums are boring for young people so the government should not pay for them.", "model": "Even if museums fail to engage some younger visitors, withdrawing public funding would deprive future generations of their cultural heritage."}
+  },
+  {
+    "id": "w004",
+    "task": "The best way to reduce traffic congestion is to provide free public transport. To what extent do you agree or disagree?",
+    "poll_question": "Free public transport is the best way to reduce traffic.",
+    "upgrades": [
+      {"b6": "If buses are free, more people will use them.", "b8": "Were public transport free of charge, a far greater number of commuters would be likely to leave their cars at home.", "why_uz": "Inversion (Were …) + aniqroq natija."},
+      {"b6": "But buses are often late and dirty.", "b8": "Nevertheless, price is not the only deterrent; unreliable and overcrowded services also discourage potential passengers.", "why_uz": "Asosiy fikrni chuqurlashtirish: narxdan tashqari boshqa sabablar."},
+      {"b6": "The government can also make cars more expensive.", "b8": "A more effective strategy might combine improved services with measures such as congestion charges.", "why_uz": "Muqobil yechimni hedging (might) va aniq misol bilan berish."}
+    ],
+    "phrases": ["While there is some merit in this idea, …", "A more effective solution would be …", "This is particularly true in …", "To a certain extent, …"],
+    "challenge": {"sentence": "There are too many cars in big cities and it makes the air very dirty.", "model": "The sheer volume of vehicles in major cities is a leading cause of air pollution."}
+  }
+]

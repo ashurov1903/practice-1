@@ -1,0 +1,130 @@
+[
+  {
+    "id": "v001",
+    "theme": "Environment",
+    "words": [
+      {"word": "exacerbate", "pos": "verb", "ipa": "/ɪɡˈzæsəbeɪt/", "def": "to make a bad situation even worse", "uz": "yomonlashtirmoq, keskinlashtirmoq", "example": "Deforestation has exacerbated the effects of flooding in the region.", "collocations": ["exacerbate the problem", "greatly exacerbate", "exacerbate tensions"]},
+      {"word": "mitigate", "pos": "verb", "ipa": "/ˈmɪtɪɡeɪt/", "def": "to make something harmful less severe", "uz": "yumshatmoq, kamaytirmoq", "example": "Planting trees in cities can help mitigate the impact of heatwaves.", "collocations": ["mitigate the effects", "mitigate risk", "help mitigate"]},
+      {"word": "irreversible", "pos": "adjective", "ipa": "/ˌɪrɪˈvɜːsəbl/", "def": "impossible to change back to a previous state", "uz": "qaytarib bo'lmaydigan", "example": "Some scientists warn that the damage to coral reefs may already be irreversible.", "collocations": ["irreversible damage", "irreversible decline", "largely irreversible"]},
+      {"word": "depletion", "pos": "noun", "ipa": "/dɪˈpliːʃn/", "def": "the reduction of something until little or none remains", "uz": "tugab borishi, kamayishi", "example": "The rapid depletion of groundwater is a growing concern for farmers.", "collocations": ["ozone depletion", "resource depletion", "rapid depletion"]}
+    ],
+    "practice": [
+      {"sentence": "Governments must act quickly to ___ the effects of rising sea levels.", "answer": "mitigate"},
+      {"sentence": "Overfishing has led to the ___ of fish stocks in the North Atlantic.", "answer": "depletion"},
+      {"sentence": "Cutting public transport funding would only ___ traffic congestion.", "answer": "exacerbate"}
+    ],
+    "story": "Years of drought had already led to the depletion of the town's reservoirs, and careless water use only exacerbated the crisis. Engineers proposed measures to mitigate the shortage, but they warned that some of the damage to the local ecosystem was irreversible."
+  },
+  {
+    "id": "v002",
+    "theme": "Education",
+    "words": [
+      {"word": "rote learning", "pos": "noun phrase", "ipa": "/rəʊt ˈlɜːnɪŋ/", "def": "learning by repetition rather than understanding", "uz": "yodlab o'rganish (tushunmasdan)", "example": "Critics argue that rote learning discourages creative thinking.", "collocations": ["rely on rote learning", "rote learning methods"]},
+      {"word": "holistic", "pos": "adjective", "ipa": "/həʊˈlɪstɪk/", "def": "dealing with the whole of something, not just separate parts", "uz": "yaxlit, kompleks", "example": "A holistic approach to education considers students' emotional as well as academic needs.", "collocations": ["holistic approach", "holistic development", "holistic view"]},
+      {"word": "curriculum", "pos": "noun", "ipa": "/kəˈrɪkjələm/", "def": "the subjects included in a course of study", "uz": "o'quv dasturi", "example": "Financial literacy should be a compulsory part of the school curriculum.", "collocations": ["national curriculum", "broaden the curriculum", "core curriculum"]},
+      {"word": "foster", "pos": "verb", "ipa": "/ˈfɒstə(r)/", "def": "to encourage the development of something", "uz": "rivojlantirmoq, qo'llab-quvvatlamoq", "example": "Group projects can foster teamwork and communication skills.", "collocations": ["foster creativity", "foster a sense of", "foster independence"]}
+    ],
+    "practice": [
+      {"sentence": "Extracurricular activities help ___ a sense of belonging among students.", "answer": "foster"},
+      {"sentence": "Memorising dates without context is a classic example of ___ .", "answer": "rote learning"},
+      {"sentence": "Many educators favour a more ___ approach that values well-being.", "answer": "holistic"}
+    ],
+    "story": "The new principal believed that rote learning had dominated the curriculum for too long. She introduced a more holistic model, with projects designed to foster curiosity and independence, and within a year the students' results had noticeably improved."
+  },
+  {
+    "id": "v003",
+    "theme": "Technology",
+    "words": [
+      {"word": "ubiquitous", "pos": "adjective", "ipa": "/juːˈbɪkwɪtəs/", "def": "seeming to be everywhere", "uz": "hamma joyda uchraydigan", "example": "Smartphones have become ubiquitous, even among young children.", "collocations": ["ubiquitous presence", "become ubiquitous", "almost ubiquitous"]},
+      {"word": "obsolete", "pos": "adjective", "ipa": "/ˈɒbsəliːt/", "def": "no longer used because something newer exists", "uz": "eskirgan", "example": "Many jobs may become obsolete as automation advances.", "collocations": ["become obsolete", "render obsolete", "largely obsolete"]},
+      {"word": "unprecedented", "pos": "adjective", "ipa": "/ʌnˈpresɪdentɪd/", "def": "never having happened before", "uz": "misli ko'rilmagan", "example": "The internet has given people unprecedented access to information.", "collocations": ["unprecedented scale", "unprecedented access", "on an unprecedented level"]},
+      {"word": "detrimental", "pos": "adjective", "ipa": "/ˌdetrɪˈmentl/", "def": "causing harm or damage", "uz": "zararli", "example": "Excessive screen time can be detrimental to children's sleep.", "collocations": ["detrimental effect", "detrimental to health", "potentially detrimental"]}
+    ],
+    "practice": [
+      {"sentence": "Cash may soon be ___ in many Scandinavian countries.", "answer": "obsolete"},
+      {"sentence": "CCTV cameras are now ___ in most large cities.", "answer": "ubiquitous"},
+      {"sentence": "Social media can have a ___ effect on teenagers' self-esteem.", "answer": "detrimental"}
+    ],
+    "story": "When the first smartphones appeared, few predicted that they would become ubiquitous within a decade. The pace of change was unprecedented: whole industries became obsolete, and researchers began to ask whether constant connectivity might be detrimental to our attention spans."
+  },
+  {
+    "id": "v004",
+    "theme": "Work & Economy",
+    "words": [
+      {"word": "lucrative", "pos": "adjective", "ipa": "/ˈluːkrətɪv/", "def": "producing a lot of money", "uz": "daromadli, foydali", "example": "Software engineering is widely seen as a lucrative career.", "collocations": ["lucrative career", "lucrative contract", "highly lucrative"]},
+      {"word": "incentive", "pos": "noun", "ipa": "/ɪnˈsentɪv/", "def": "something that encourages a person to do something", "uz": "rag'bat, turtki", "example": "Tax breaks provide an incentive for companies to invest in green energy.", "collocations": ["financial incentive", "provide an incentive", "strong incentive"]},
+      {"word": "precarious", "pos": "adjective", "ipa": "/prɪˈkeəriəs/", "def": "not safe or certain; likely to get worse", "uz": "beqaror, xavfli", "example": "Many gig workers are in precarious employment with no sick pay.", "collocations": ["precarious position", "precarious employment", "financially precarious"]},
+      {"word": "disparity", "pos": "noun", "ipa": "/dɪˈspærəti/", "def": "a large, often unfair difference", "uz": "tafovut, nomutanosiblik", "example": "There is a growing disparity between urban and rural incomes.", "collocations": ["income disparity", "widening disparity", "regional disparities"]}
+    ],
+    "practice": [
+      {"sentence": "The gender pay ___ remains a serious issue in many industries.", "answer": "disparity"},
+      {"sentence": "Without a contract, freelancers often find themselves in a ___ situation.", "answer": "precarious"},
+      {"sentence": "Bonuses are a common ___ to improve staff performance.", "answer": "incentive"}
+    ],
+    "story": "Although the tech sector offered lucrative salaries, the disparity between senior engineers and contract staff was striking. Many contractors lived in a precarious position, so the company introduced financial incentives to keep its best people."
+  },
+  {
+    "id": "v005",
+    "theme": "Health",
+    "words": [
+      {"word": "sedentary", "pos": "adjective", "ipa": "/ˈsedntri/", "def": "involving a lot of sitting and little exercise", "uz": "kam harakatli (o'tirib ishlash)", "example": "A sedentary lifestyle increases the risk of heart disease.", "collocations": ["sedentary lifestyle", "sedentary job", "sedentary behaviour"]},
+      {"word": "susceptible", "pos": "adjective", "ipa": "/səˈseptəbl/", "def": "easily affected or harmed by something", "uz": "moyil, ta'sirchan", "example": "Elderly people are more susceptible to infections.", "collocations": ["susceptible to disease", "highly susceptible", "particularly susceptible"]},
+      {"word": "alleviate", "pos": "verb", "ipa": "/əˈliːvieɪt/", "def": "to make pain or a problem less severe", "uz": "yengillashtirmoq", "example": "Regular exercise can alleviate symptoms of anxiety.", "collocations": ["alleviate pain", "alleviate poverty", "help alleviate"]},
+      {"word": "preventive", "pos": "adjective", "ipa": "/prɪˈventɪv/", "def": "intended to stop something bad from happening", "uz": "profilaktik, oldini oluvchi", "example": "Investing in preventive healthcare saves money in the long run.", "collocations": ["preventive measures", "preventive medicine", "take preventive action"]}
+    ],
+    "practice": [
+      {"sentence": "Office workers with ___ jobs should take regular breaks to walk.", "answer": "sedentary"},
+      {"sentence": "Vaccination is one of the most effective ___ measures.", "answer": "preventive"},
+      {"sentence": "Children who sleep poorly are more ___ to colds.", "answer": "susceptible"}
+    ],
+    "story": "After years in a sedentary office job, Daniel noticed he had become susceptible to back pain. His doctor recommended preventive exercises rather than painkillers, and within a few weeks a daily walk had alleviated most of his symptoms."
+  },
+  {
+    "id": "v006",
+    "theme": "Society & Government",
+    "words": [
+      {"word": "marginalised", "pos": "adjective", "ipa": "/ˈmɑːdʒɪnəlaɪzd/", "def": "treated as unimportant and excluded from society", "uz": "chetga surilgan", "example": "Free libraries offer vital support to marginalised communities.", "collocations": ["marginalised groups", "socially marginalised", "the most marginalised"]},
+      {"word": "allocate", "pos": "verb", "ipa": "/ˈæləkeɪt/", "def": "to give money or resources for a particular purpose", "uz": "ajratmoq (mablag')", "example": "The government should allocate more funding to mental health services.", "collocations": ["allocate funds", "allocate resources", "allocate a budget"]},
+      {"word": "enforce", "pos": "verb", "ipa": "/ɪnˈfɔːs/", "def": "to make people obey a law or rule", "uz": "ijro etilishini ta'minlamoq", "example": "Laws against littering are rarely enforced.", "collocations": ["enforce the law", "strictly enforce", "enforce regulations"]},
+      {"word": "cohesion", "pos": "noun", "ipa": "/kəʊˈhiːʒn/", "def": "the state of being united and working well together", "uz": "jipslik, birdamlik", "example": "Community events help build social cohesion.", "collocations": ["social cohesion", "community cohesion", "undermine cohesion"]}
+    ],
+    "practice": [
+      {"sentence": "Strict speed limits mean little if the police do not ___ them.", "answer": "enforce"},
+      {"sentence": "Rising inequality can undermine social ___ .", "answer": "cohesion"},
+      {"sentence": "The council decided to ___ £2 million to new parks.", "answer": "allocate"}
+    ],
+    "story": "The city council decided to allocate part of its budget to programmes for marginalised families. Officials hoped this would strengthen social cohesion, though critics pointed out that existing anti-discrimination rules were still poorly enforced."
+  },
+  {
+    "id": "v007",
+    "theme": "Media & Advertising",
+    "words": [
+      {"word": "sensationalism", "pos": "noun", "ipa": "/senˈseɪʃənəlɪzəm/", "def": "presenting news in a shocking way to attract attention", "uz": "shov-shuvbozlik", "example": "Tabloids are often criticised for their sensationalism.", "collocations": ["media sensationalism", "accused of sensationalism"]},
+      {"word": "credible", "pos": "adjective", "ipa": "/ˈkredəbl/", "def": "able to be believed or trusted", "uz": "ishonchli", "example": "Students should learn how to identify credible sources online.", "collocations": ["credible source", "credible evidence", "highly credible"]},
+      {"word": "scrutiny", "pos": "noun", "ipa": "/ˈskruːtəni/", "def": "careful and detailed examination", "uz": "sinchkov tekshiruv", "example": "Politicians are under constant media scrutiny.", "collocations": ["under scrutiny", "public scrutiny", "close scrutiny"]},
+      {"word": "manipulate", "pos": "verb", "ipa": "/məˈnɪpjuleɪt/", "def": "to control or influence someone unfairly", "uz": "manipulyatsiya qilmoq", "example": "Advertisers may manipulate children into wanting unhealthy food.", "collocations": ["manipulate public opinion", "easily manipulated", "manipulate data"]}
+    ],
+    "practice": [
+      {"sentence": "The company's accounts came under close ___ after the scandal.", "answer": "scrutiny"},
+      {"sentence": "Fake news can easily ___ public opinion before an election.", "answer": "manipulate"},
+      {"sentence": "A ___ news outlet always checks facts before publishing.", "answer": "credible"}
+    ],
+    "story": "When the story broke, several outlets were accused of sensationalism, using dramatic headlines that manipulated readers' emotions. Under growing public scrutiny, the most credible newspapers published corrections and explained how they had verified their sources."
+  },
+  {
+    "id": "v008",
+    "theme": "Cities & Urbanisation",
+    "words": [
+      {"word": "congestion", "pos": "noun", "ipa": "/kənˈdʒestʃən/", "def": "a situation where a place is too crowded, especially with traffic", "uz": "tirbandlik", "example": "Congestion charges have reduced traffic in central London.", "collocations": ["traffic congestion", "ease congestion", "severe congestion"]},
+      {"word": "sprawl", "pos": "noun", "ipa": "/sprɔːl/", "def": "the uncontrolled spread of a city into the countryside", "uz": "shaharning tartibsiz kengayishi", "example": "Urban sprawl destroys farmland and increases car dependency.", "collocations": ["urban sprawl", "suburban sprawl", "curb sprawl"]},
+      {"word": "gentrification", "pos": "noun", "ipa": "/ˌdʒentrɪfɪˈkeɪʃn/", "def": "the process of a poor area becoming wealthier, often pushing out residents", "uz": "gentrifikatsiya (hududning qimmatlashuvi)", "example": "Gentrification has pushed rents beyond the reach of local families.", "collocations": ["rapid gentrification", "resist gentrification"]},
+      {"word": "infrastructure", "pos": "noun", "ipa": "/ˈɪnfrəstrʌktʃə(r)/", "def": "basic systems such as roads, power and water", "uz": "infratuzilma", "example": "Rapid urbanisation has put enormous pressure on infrastructure.", "collocations": ["invest in infrastructure", "transport infrastructure", "ageing infrastructure"]}
+    ],
+    "practice": [
+      {"sentence": "Building more roads rarely solves traffic ___ in the long term.", "answer": "congestion"},
+      {"sentence": "Many cities suffer from ageing ___ built a century ago.", "answer": "infrastructure"},
+      {"sentence": "Green belts were created to prevent urban ___ .", "answer": "sprawl"}
+    ],
+    "story": "As the city grew, urban sprawl swallowed the surrounding villages and congestion became a daily nightmare. The mayor promised to invest in infrastructure, but residents of older districts feared that the new metro would bring gentrification and higher rents."
+  }
+]

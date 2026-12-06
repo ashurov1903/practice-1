@@ -1,0 +1,241 @@
+[
+  {
+    "id": "g001",
+    "title": "Negative inversion",
+    "level": "C1",
+    "rule_uz": "Gap boshida inkor yoki cheklovchi so'z (Never, Rarely, Seldom, Not only, Hardly, No sooner, Under no circumstances) kelsa, yordamchi fe'l egadan oldin keladi — xuddi savoldagidek. Bu uslub Writing va Speaking'da Grammatical Range ballini oshiradi.",
+    "structure": [
+      "Never / Rarely / Seldom + aux + subject + verb",
+      "Not only + aux + subject + verb, but … also",
+      "No sooner + had + subject + V3 + than …"
+    ],
+    "examples": [
+      {
+        "plain": "I have never seen such a beautiful city.",
+        "upgraded": "Never have I seen such a beautiful city."
+      },
+      {
+        "plain": "Technology saves time and it also improves accuracy.",
+        "upgraded": "Not only does technology save time, but it also improves accuracy."
+      },
+      {
+        "plain": "As soon as the law was passed, crime fell.",
+        "upgraded": "No sooner had the law been passed than crime fell."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Rarely people read newspapers nowadays.",
+        "right": "Rarely do people read newspapers nowadays."
+      },
+      {
+        "wrong": "No sooner had I arrived when it started to rain.",
+        "right": "No sooner had I arrived than it started to rain."
+      }
+    ],
+    "practice": [
+      {
+        "q": "Governments seldom admit their mistakes. → Seldom …",
+        "a": "Seldom do governments admit their mistakes."
+      },
+      {
+        "q": "She not only speaks French but also teaches it. → Not only …",
+        "a": "Not only does she speak French, but she also teaches it."
+      },
+      {
+        "q": "You should not leave the door open under any circumstances. → Under no circumstances …",
+        "a": "Under no circumstances should you leave the door open."
+      }
+    ],
+    "quiz": {
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Hardly I had started when the phone rang.",
+        "Hardly had I started when the phone rang.",
+        "Hardly had I started than the phone rang.",
+        "Hardly I started when the phone rang."
+      ],
+      "correct": 1,
+      "explanation": "Hardly + had + subject + V3 + WHEN. 'Than' faqat 'No sooner' bilan ishlatiladi."
+    }
+  },
+  {
+    "id": "g002",
+    "title": "Cleft sentences",
+    "level": "C1",
+    "rule_uz": "Cleft sentence — gapning bir qismini ajratib, unga urg'u berish usuli. 'It is/was … that …' yoki 'What … is/was …' qoliplari yordamida fikringizni aniq va ta'sirli ifodalaysiz.",
+    "structure": [
+      "It is / was + focus + that / who + rest",
+      "What + subject + verb + is / was + focus",
+      "The reason why … is that …"
+    ],
+    "examples": [
+      {
+        "plain": "The government should invest in public transport.",
+        "upgraded": "What the government should do is invest in public transport."
+      },
+      {
+        "plain": "Parents, not teachers, shape children's values.",
+        "upgraded": "It is parents, not teachers, who shape children's values."
+      },
+      {
+        "plain": "People move to cities because they want jobs.",
+        "upgraded": "The reason why people move to cities is that they want jobs."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "What I need it is more practice.",
+        "right": "What I need is more practice."
+      },
+      {
+        "wrong": "The reason why is because it is cheap.",
+        "right": "The reason why is that it is cheap."
+      }
+    ],
+    "practice": [
+      {
+        "q": "Lack of funding causes the problem. → It is …",
+        "a": "It is lack of funding that causes the problem."
+      },
+      {
+        "q": "I love the atmosphere of this city. → What …",
+        "a": "What I love about this city is the atmosphere."
+      },
+      {
+        "q": "Young people need better career advice. → What young people …",
+        "a": "What young people need is better career advice."
+      }
+    ],
+    "quiz": {
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "What surprised me it was the price.",
+        "It was the price what surprised me.",
+        "What surprised me was the price.",
+        "That surprised me was the price."
+      ],
+      "correct": 2,
+      "explanation": "What + clause + was + focus. Ortiqcha 'it' yoki 'what' kerak emas."
+    }
+  },
+  {
+    "id": "g003",
+    "title": "Mixed conditionals",
+    "level": "C1",
+    "rule_uz": "Mixed conditional — o'tmishdagi shart va hozirgi natija (yoki aksincha) bir gapda aralashadi. IELTS Speaking Part 3'da o'tmish qarorlari va hozirgi holatni solishtirish uchun juda foydali.",
+    "structure": [
+      "If + past perfect, … would + verb (now)",
+      "If + past simple, … would have + V3 (past)"
+    ],
+    "examples": [
+      {
+        "plain": "I didn't study medicine, so I am not a doctor now.",
+        "upgraded": "If I had studied medicine, I would be a doctor now."
+      },
+      {
+        "plain": "She isn't confident, so she didn't apply for the job.",
+        "upgraded": "If she were more confident, she would have applied for the job."
+      },
+      {
+        "plain": "The city didn't build a metro, so traffic is terrible today.",
+        "upgraded": "Had the city built a metro, traffic would not be so terrible today."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "If I would have known, I would tell you.",
+        "right": "If I had known, I would have told you."
+      },
+      {
+        "wrong": "If I had studied harder, I would pass the exam yesterday.",
+        "right": "If I had studied harder, I would have passed the exam yesterday."
+      }
+    ],
+    "practice": [
+      {
+        "q": "I missed the flight, so I'm not in London now. → If …",
+        "a": "If I hadn't missed the flight, I would be in London now."
+      },
+      {
+        "q": "He is not careful, so he made that mistake. → If …",
+        "a": "If he were more careful, he wouldn't have made that mistake."
+      },
+      {
+        "q": "We didn't save money, so we can't buy a house. → Had …",
+        "a": "Had we saved money, we could buy a house now."
+      }
+    ],
+    "quiz": {
+      "question": "If I ___ English as a child, I would be fluent now.",
+      "options": [
+        "learnt",
+        "had learnt",
+        "would learn",
+        "have learnt"
+      ],
+      "correct": 1,
+      "explanation": "O'tmishdagi shart (had learnt) + hozirgi natija (would be)."
+    }
+  },
+  {
+    "id": "g004",
+    "title": "Participle clauses",
+    "level": "C1",
+    "rule_uz": "Participle clause — ikki gapni bitta ixcham gapga birlashtirish: -ing (faol), V3 (majhul) yoki Having + V3 (avval sodir bo'lgan). Writing Task 2'da gaplarni tabiiy va akademik qiladi.",
+    "structure": [
+      "V-ing …, subject + verb (bir vaqtda / sabab)",
+      "V3 …, subject + verb (majhul)",
+      "Having + V3 …, subject + verb (avvalroq)"
+    ],
+    "examples": [
+      {
+        "plain": "Because they live far from the city, many people commute for hours.",
+        "upgraded": "Living far from the city, many people commute for hours."
+      },
+      {
+        "plain": "The bridge was built in 1890 and it is still in use.",
+        "upgraded": "Built in 1890, the bridge is still in use."
+      },
+      {
+        "plain": "After she had finished her degree, she moved abroad.",
+        "upgraded": "Having finished her degree, she moved abroad."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Walking to school, the rain started.",
+        "right": "Walking to school, I got caught in the rain. (ega bir xil bo'lishi shart!)"
+      },
+      {
+        "wrong": "Having finish the report, he went home.",
+        "right": "Having finished the report, he went home."
+      }
+    ],
+    "practice": [
+      {
+        "q": "The report was written in a hurry, so it contained errors. → Written …",
+        "a": "Written in a hurry, the report contained errors."
+      },
+      {
+        "q": "Because he felt tired, he went to bed early. → Feeling …",
+        "a": "Feeling tired, he went to bed early."
+      },
+      {
+        "q": "After they had analysed the data, the researchers published the results. → Having …",
+        "a": "Having analysed the data, the researchers published the results."
+      }
+    ],
+    "quiz": {
+      "question": "___ by millions of tourists every year, Venice faces serious overcrowding.",
+      "options": [
+        "Visiting",
+        "Visited",
+        "Having visited",
+        "To visit"
+      ],
+      "correct": 1,
+      "explanation": "Venetsiya tashrif buyuriladi (majhul) → V3: Visited."
+    }
+  }
+]
