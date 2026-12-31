@@ -143,7 +143,10 @@ def main() -> None:
         publish(Telegram("", "", dry_run=True), lesson, images)
         return
 
-    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    if not token:
+        sys.exit("TELEGRAM_BOT_TOKEN bo'sh: GitHub → Settings → Secrets and variables → Actions → "
+                 "New repository secret qo'shing (README 4-qadam).")
     channel = os.environ.get("TELEGRAM_CHANNEL", "@IELTS_C1C2")
     publish(Telegram(token, channel), lesson, images)
 
